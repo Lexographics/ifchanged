@@ -1,0 +1,9 @@
+include:
+  - proto/**/*.proto
+
+command:
+  # Requires protoc + Go plugins in PATH:
+  #   go install google.golang.org/protobuf/cmd/protoc-gen-go@latest
+  #   go install google.golang.org/grpc/cmd/protoc-gen-go-grpc@latest
+  - protoc --go_out=. --go-grpc_out=. {{relFile}}
+

@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package echo.v1;
+
+option go_package = "example.com/echo/gen/echo/v1;echov1";
+
+service GreetService {
+  rpc Greet(GreetRequest) returns (GreetResponse) {}
+}
+
+message GreetRequest {
+  string name = 1;
+}
+
+message GreetResponse {
+  string greeting = 1;
+}
+

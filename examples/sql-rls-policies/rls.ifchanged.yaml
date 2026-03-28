@@ -1,0 +1,7 @@
+include:
+  - policies/**/*.sql
+
+command:
+  - psql -U postgres -d myapp -f {{file}}
+
+

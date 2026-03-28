@@ -1,0 +1,9 @@
+include:
+  - sql/migrations/**/*.sql
+
+exclude:
+  - sql/migrations/test_migration.sql
+
+command:
+  - psql -U postgres -d myapp -f {{file}}
+

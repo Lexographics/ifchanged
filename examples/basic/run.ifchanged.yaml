@@ -1,0 +1,17 @@
+
+include:
+  - "*.txt"
+
+exclude:
+  - "excluded.txt"
+
+command:
+  - echo "File changed {{file}}"
+
+has-changes:
+  - echo "There are changes in files"
+
+no-changes:
+  - echo "There are no changes in files"
+
+state: ./state.yaml
