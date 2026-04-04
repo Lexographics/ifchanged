@@ -1,4 +1,6 @@
 
+env-file: ".test.env"
+
 include:
   - "*.txt"
 
@@ -6,7 +8,7 @@ exclude:
   - "excluded.txt"
 
 command:
-  - echo "File changed {{file}}"
+  - echo "File changed {{file}} (SECRET_VALUE is $SECRET_VALUE)"
 
 has-changes:
   - echo "There are changes in files"

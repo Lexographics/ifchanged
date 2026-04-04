@@ -16,6 +16,7 @@ type Config struct {
 	HasChanges []string `yaml:"has-changes"`
 	NoChanges  []string `yaml:"no-changes"`
 	State      string   `yaml:"state"`
+	EnvFile    string   `yaml:"env-file"`
 }
 
 func loadConfig(path string) (Config, error) {

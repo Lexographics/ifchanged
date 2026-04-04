@@ -117,9 +117,9 @@ Expanded once per changed file; paths use the host’s native separators except 
 | ---------- | ------------------- | ------------------------------------------------------------ |
 | `-config`  | -                   | Path to a specific `*.ifchanged.yaml` file                   |
 | `-state`   | `~/.ifchanged.yaml` | Path to state file                                           |
+| `-env-file`| -                   | Path to a .env file to load for all commands
 | `-dry-run` | false               | Print commands that would run; don't execute or update state |
 | `-clean`   | false               | Clear stored hashes for matched files, then run commands     |
-
 
 ## Subcommands
 

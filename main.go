@@ -10,6 +10,7 @@ import (
 func main() {
 	configFlag := flag.String("config", "", "path to a specific *.ifchanged.yaml file")
 	stateFlag := flag.String("state", "", "path to state file (default: ~/.ifchanged.yaml)")
+	envFileFlag := flag.String("env-file", "", "path to a .env file to load for all commands")
 	dryRun := flag.Bool("dry-run", false, "print commands that would run without executing or updating state")
 	clean := flag.Bool("clean", false, "remove stored hashes for matched files before running")
 	flag.Parse()
@@ -123,7 +124,7 @@ func main() {
 				}
 			}
 
-			if err := runConfig(cfg, cfgPath, dir, state, *dryRun); err != nil {
+			if err := runConfig(cfg, cfgPath, dir, state, *dryRun, *envFileFlag); err != nil {
 				fmt.Fprintf(os.Stderr, "error processing config %s: %v\n", cfgPath, err)
 			}
 		}
